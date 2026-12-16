@@ -10,8 +10,8 @@ Audience: elementary school students and learners of all ages, including adults 
 
 ## Current status and scope
 
-- The project is in the planning stage as of December 2026.
-- The README describes intended features, not completed functionality.
+- A local Python prototype implements M1/M2 and owner-approved Grocery and Kitchen activities from M3 as of December 2026; see docs/RUNTIME.md. Course submission compatibility remains unverified. Other M3 contexts and M4–M6 remain pending approval.
+- The README distinguishes implemented functionality from the intended roadmap. Read docs/GAME_DESIGN.md as the central design reference before planning or implementing a milestone.
 - The first implementation should prioritize working game mechanics over artwork.
 - Do not implement features merely because they appear in the roadmap. Follow the owner's current task and approved scope.
 - Do not assume a specific graphics framework, deployment platform, or final technology stack. Python is the initial direction for Code in Place; verify course runtime constraints before selecting libraries.

@@ -96,9 +96,30 @@ Know Your Place originated as a final project for Stanford University's Code in 
 
 ## Development Status
 
-Early development — December 2026.
+Three-location local playable prototype — December 2026.
 
-The project is currently in its conceptual and planning stage. Features described in this README represent the intended direction of development.
+The Corner Store now has one complete activity: combine two snack prices using base-ten decomposition and regrouping, request progressive hints or a tens-and-ones aid, retry, and return to the store or neighborhood. An optional coin tray uses ordinary U.S. pennies (1¢), nickels (5¢), dimes (10¢), and quarters (25¢), with add/remove/clear controls. Its total can be copied into the answer field before checking. Other valid strategies stay behind “See another way (optional)” after success. Cents and explicit dollar notation are supported. Answer drafts, coins, and completion are preserved during the current session.
+
+Two more playable destinations are available from the illustrated neighborhood:
+
+- **Grocery Run:** compare an 8 oz bag of oats for $4.00 with a 16 oz bag for $6.00, with 20% off the larger bag. Choose the better deal and enter its discounted price per ounce. Hints explain the coupon and unit price.
+- **The Kitchen:** measure 1/4 cup of lemon juice using teaspoons. U.S. customary cup/tablespoon/teaspoon conversion factors, measuring tools, and visible unit cancellation explain dimensional analysis. Fractions are calculated exactly.
+
+Each location has its own hints, visual aid, input validation, retry feedback, optional alternative explanation, and session progress. You can leave an unfinished activity, visit another building, and return to your draft. The scenes still use replaceable temporary drawings.
+
+### Play locally
+
+With Python 3.12+ and Tkinter installed, run:
+
+```text
+python game.py
+```
+
+On Windows, you can also double-click `Start Game.cmd`. Use the visible buttons or Tab/Shift+Tab to navigate, Enter/Space to activate buttons, Enter to check an answer, and Escape to close/back. No timer, account, installation of extra packages, or final artwork is required. Progress resets when you close the application.
+
+Run checks with `python -m unittest discover -s tests -v` on a graphical desktop. See [runtime and code notes](docs/RUNTIME.md) for details and course compatibility limitations, and the [artwork brief](docs/ART_BRIEF.md) for the four replaceable scene illustrations.
+
+The [Game Design Document](docs/GAME_DESIGN.md) is the central design reference. The prototype implements M1/M2 and the owner-approved Grocery and Kitchen portions of M3. Around the Clock, linked quests, custom pixel artwork, movement, and later milestones remain planned. Code in Place submission compatibility is still unverified.
 
 ---
 

@@ -2,12 +2,14 @@
 
 **Version:** 0.1 • **Date:** December 16, 2026  
 **Creator and product owner:** Rinnyssance  
-**Status:** Design specification; implementation pending owner-directed milestones  
+**Status:** Design specification with three playable local destinations; unapproved milestones remain planned
 **Companion documents:** [README](../README.md) · [Agent guidelines](../AGENTS.md)
 
 > Big numbers. Little adventures.
 
 This document defines the intended experience, educational design, visual direction, game systems, and development sequence. It is not a claim that any of the proposed functionality is already implemented. The current coding task and AGENTS.md govern execution; this document does not authorize implementing the full roadmap.
+
+**Implementation note — December 16, 2026:** M1 Corner Store behavior and M2 simple local presentation are implemented with Python/Tkinter and temporary shapes. The owner subsequently authorized two additional playable buildings: Grocery Run for unit-price comparison with a 20% coupon, and The Kitchen for measuring cups/spoons and dimensional analysis. These selected M3 contexts are implemented with independent session progress. Around the Clock, connected quests, movement, and M4–M6 remain unimplemented. Course submission compatibility remains open; Tkinter is a provisional local adapter. See [runtime notes](RUNTIME.md) and the [artwork brief](ART_BRIEF.md). Learner comprehension has not yet been evaluated.
 
 ## 1. Product vision
 
@@ -73,7 +75,7 @@ Possible future modes (not committed requirements): **Explore** for untimed expe
 
 ## 3. Neighborhood and activity design
 
-Locations are contexts, not rigid mathematical subject silos. All locations below are planned; the first playable slice need not include them all.
+Locations are contexts, not rigid mathematical subject silos. Corner Store, Grocery Run, and The Kitchen each have one playable activity. Around the Clock and the broader activities below remain planned. The neighborhood currently connects destinations through native buttons rather than movement.
 
 | Destination | Visual identity | Example activities | Learning focus |
 | --- | --- | --- | --- |
@@ -110,6 +112,10 @@ A resident asks the player to prepare dinner by 6:00 p.m. The player has $20.00,
 This illustrates how several skills can serve the same narrative. Such multi-location adventures are optional until each underlying interaction works reliably.
 
 ## 4. Educational system
+
+**Owner-approved instructional emphasis — December 16, 2026:** Teach base-ten decomposition and regrouping first. Main hints and the initial success explanation use hundreds, tens, and ones, with exchanges that conserve quantity. Other valid strategies remain optional behind “See another way” after success. Separately, the Corner Store includes an optional ordinary U.S. coin tray with pennies (1¢), nickels (5¢), dimes (10¢), quarters (25¢), and add/remove/clear controls. Coin denominations are not restricted to powers of ten. Using the tray total prepares an answer; the player still chooses when to check it.
+
+**Approved activity extensions:** Grocery Run compares net-weight unit prices after applying a coupon to the designated package: 8 oz for $4.00 versus 16 oz for $6.00 with 20% off. The learner selects the better deal and supplies its price per ounce (30¢/oz versus 50¢/oz). The Kitchen uses 1/4 cup of lemon juice and a teaspoon measure, with exact U.S. customary conversion factors and explicit unit cancellation: 1/4 cup × (16 tbsp / cup) × (3 tsp / tbsp) = 12 tsp. These are authored single activities; no generated curriculum or real shopping transactions are involved. Kitchen volume measures and grocery net-weight ounces are distinct quantities. Each activity has its own main explanation and optional alternative; base-ten arithmetic remains the Corner Store foundation and informs the grocery percentage hints.
 
 ### Initial curriculum
 
