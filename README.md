@@ -14,6 +14,12 @@ Know Your Place is a **Python game** with a Tkinter interface. The current local
 
 Every activity includes optional hints, a visual aid, input guidance, supportive retry feedback, and an explanation. Other solution methods stay behind **See another way (optional)**. Each location preserves its own draft and progress during the session, so you can leave an errand and return to it.
 
+### Phase One — Corner Store
+
+![Phase One Corner Store activity showing two snack prices, answer controls, and an optional base-ten tens-and-ones visual aid](docs/screenshots/phase-one-corner-store.jpg)
+
+The first playable Corner Store activity, shown in the current Python/Tkinter build with temporary artwork and the optional tens-and-ones aid open.
+
 The current build is on **[`codex/first-playable`](https://github.com/rinnyssance/know-your-place/tree/codex/first-playable)**. Select that branch on GitHub to view the game files; it has not been merged into `main`.
 
 ## Run the Game
