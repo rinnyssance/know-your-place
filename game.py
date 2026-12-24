@@ -6,6 +6,7 @@ from game_state import GameState
 from activities import ACTIVITIES
 from math_logic import COINS, SNACKS, format_money
 from scenes import SceneRenderer
+from walk_view import WalkView
 
 
 PARCHMENT = "#FFF1D5"
@@ -18,6 +19,7 @@ SAND = "#E4D6B5"
 class Game:
     def __init__(self, root):
         self.root = root
+        self.walk = None
         self.sessions = {key: GameState(activity_id=key) for key in ACTIVITIES}
         self.state = self.sessions["corner_store"]
         self.modal = None
@@ -74,6 +76,7 @@ class Game:
         self.location_title = self.label(self.location_bar, "", 12, True, bg=SAND)
         self.location_title.pack(side="left")
         self.back_button = self.button(self.location_bar, "← Neighborhood", self.back)
+        self.walk_button = self.button(self.location_bar, "Walk to Tami’s kitchen →", self.start_walk, True)
         self.stage = tk.Frame(self.root, bg="#B1CF68")
         self.stage.pack(fill="both", expand=True)
         self.canvas = tk.Canvas(self.stage, bg="#B1CF68", highlightthickness=0)
@@ -107,6 +110,7 @@ class Game:
         completed = sum(session.completed for session in self.sessions.values())
         self.header_status.config(text=f"{completed} OF 3 ERRANDS COMPLETE" if completed else "THREE PLACES. LITTLE ADVENTURES.")
         if inside:
+            self.walk_button.pack_forget()
             self.back_button.pack(side="right")
             self.kicker.config(text=activity["kicker"])
             self.story_heading.config(text=activity["heading"])
@@ -117,6 +121,7 @@ class Game:
             self.action_button.pack()
         else:
             self.back_button.pack_forget()
+            self.walk_button.pack(side="right")
             self.kicker.config(text="CHOOSE YOUR NEXT LITTLE ADVENTURE")
             self.story_heading.config(text="Welcome to the neighborhood.")
             self.story_text.config(text="Help at the counter, compare a grocery deal,\nor measure ingredients in the kitchen. Where to first?")
@@ -128,6 +133,12 @@ class Game:
                 self.destination_buttons[key] = button
             self.action_button = self.destination_buttons["corner_store"]
         self.renderer.draw(self.state.location)
+
+    def start_walk(self):
+        try:
+            self.walk = WalkView(self)
+        except (OSError, ValueError, KeyError, StopIteration, tk.TclError):
+            self.story_text.config(text="The walking map is unavailable. Choose a lesson directly.")
 
     def enter_store(self):
         self.enter_location("corner_store")
@@ -171,6 +182,11 @@ class Game:
             self.modal_host = None
         self.answer_entry = None
         self.back_button.config(state="normal")
+        if self.walk:
+            self.state.go_back()
+            self.render_location()
+            self.walk.show()
+            return
         self.render_location()
         self.action_button.focus_set()
 

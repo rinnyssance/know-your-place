@@ -22,6 +22,43 @@ class InterfaceTests(unittest.TestCase):
         self.root.destroy()
         self.assertEqual(self.errors, [])
 
+    def test_walk_and_resume(self):
+        game = self.game
+        game.walk_button.invoke()
+        self.root.update()
+        view = game.walk
+        view.direct.invoke()
+        self.root.update()
+        view.talk.invoke()
+        self.assertIn("Tami", view.message["text"])
+        view.canvas.focus_force()
+        view.canvas.event_generate("<Up>")
+        self.root.update()
+        position = view.world.position
+        self.assertEqual(position, (240, 276))
+        view.direct.invoke()
+        self.root.update()
+        game.answer_var.set("12 tsp")
+        game.close_challenge()
+        self.root.update()
+        self.assertEqual(view.world.position, position)
+        self.assertEqual(self.root.grab_current(), view.window)
+        view.leave.invoke()
+        view.close()
+        game.destination_buttons["kitchen"].invoke()
+        game.open_challenge()
+        self.assertEqual(game.answer_var.get(), "12 tsp")
+        game.submit()
+        self.assertTrue(game.state.completed)
+
+    def test_missing_walk_art(self):
+        with TemporaryDirectory() as folder, patch("walk_view.ASSETS", Path(folder)):
+            self.game.walk_button.invoke()
+        self.assertIsNone(self.game.walk)
+        self.assertIn("unavailable", self.game.story_text["text"])
+        self.game.destination_buttons["kitchen"].invoke()
+        self.assertEqual(self.game.state.location, "kitchen")
+
     def test_complete_flow_and_keyboard_modal(self):
         game = self.game
         self.root.focus_force()
