@@ -1,0 +1,50 @@
+{
+ "id":"garden_sewing","displayName":"Lena's Garden & Sewing",
+ "scene":"assets/environments/garden_sewing/interior-base.png",
+ "dropInScene":"assets/scenes/garden_sewing.png",
+ "highResolutionScene":"assets/environments/garden_sewing/interior-2x.png",
+ "storefront":"assets/environments/garden_sewing/storefront.png",
+ "activityDesign":"assets/environments/garden_sewing/maps/activity-design.json",
+ "coordinateSystem":{"width":480,"height":320,"origin":"top-left","unit":"logical pixel","rectangleFormat":["x","y","width","height"]},
+ "player":{"spawn":[240,279],"feetCollisionRadius":4,"suggestedFrameSize":[32,32],"frameFeetOrigin":[16,30]},
+ "exit":{"id":"door_to_neighborhood","rect":[188,300,104,20],"approach":[240,309],"target":"neighborhood"},
+ "groundRegions":[[35,108,410,143],[188,246,104,74]],
+ "colliders":[
+  {"id":"potting_bench","rect":[63,108,107,3]},
+  {"id":"planting_bed","rect":[27,112,126,58]},
+  {"id":"area_bed","rect":[18,173,140,78]},
+  {"id":"sewing_machine_bench","rect":[308,108,127,3]},
+  {"id":"fabric_cutting_table","rect":[318,115,137,65]},
+  {"id":"quilt_table","rect":[313,180,153,71]},
+  {"id":"entry_left_post","rect":[168,242,20,58]},
+  {"id":"entry_right_post","rect":[292,242,21,58]}
+ ],
+ "objectSprites":[
+  {"id":"seed_tray","asset":"assets/environments/garden_sewing/objects/scene/seed-tray.png","rect":[64,58,30,30]},
+  {"id":"watering_can","asset":"assets/environments/garden_sewing/objects/scene/watering-can.png","rect":[92,56,30,30]},
+  {"id":"seed_packet","asset":"assets/environments/garden_sewing/objects/scene/seed-packet.png","rect":[120,60,25,25]},
+  {"id":"trowel","asset":"assets/environments/garden_sewing/objects/scene/trowel.png","rect":[143,60,25,25]},
+  {"id":"sewing_machine","asset":"assets/environments/garden_sewing/objects/scene/sewing-machine.png","rect":[320,43,46,46]},
+  {"id":"thread","asset":"assets/environments/garden_sewing/objects/scene/thread-spool.png","rect":[372,60,23,23]},
+  {"id":"pincushion","asset":"assets/environments/garden_sewing/objects/scene/pincushion.png","rect":[396,60,23,23]},
+  {"id":"purple_fabric","asset":"assets/environments/garden_sewing/objects/scene/purple-fabric.png","rect":[320,111,39,39]},
+  {"id":"cream_fabric","asset":"assets/environments/garden_sewing/objects/scene/cream-fabric.png","rect":[348,128,28,28]},
+  {"id":"measuring_tape","asset":"assets/environments/garden_sewing/objects/scene/measuring-tape.png","rect":[379,119,32,32]},
+  {"id":"scissors","asset":"assets/environments/garden_sewing/objects/scene/fabric-scissors.png","rect":[418,120,27,27]},
+  {"id":"quilt_square","asset":"assets/environments/garden_sewing/objects/scene/quilt-square.png","rect":[359,174,54,54]},
+  {"id":"button_jar","asset":"assets/environments/garden_sewing/objects/scene/button-jar.png","rect":[325,185,30,30]},
+  {"id":"quilt_thread","asset":"assets/environments/garden_sewing/objects/scene/thread-spool.png","rect":[420,187,23,23]},
+  {"id":"lavender","asset":"assets/environments/garden_sewing/objects/scene/lavender.png","rect":[440,185,22,22]}
+ ],
+ "stations":[
+  {"id":"potting","number":1,"name":"Fill the seed trays","activityId":"garden_seed_count","hotspot":[63,55,107,56],"approach":[181,119],"interactionRadius":17},
+  {"id":"planting","number":2,"name":"Space the seedlings","activityId":"garden_plant_spacing","hotspot":[27,112,126,58],"approach":[168,145],"interactionRadius":16},
+  {"id":"bed","number":3,"name":"Measure the raised bed","activityId":"garden_area_perimeter","hotspot":[18,173,140,78],"approach":[175,208],"interactionRadius":17},
+  {"id":"fabric","number":4,"name":"Measure and cut fabric","activityId":"sewing_fabric_fraction","hotspot":[318,115,137,65],"approach":[302,151],"interactionRadius":16},
+  {"id":"machine","number":5,"name":"Resize the pattern","activityId":"sewing_pattern_scale","hotspot":[308,43,127,68],"approach":[297,119],"interactionRadius":17},
+  {"id":"quilt","number":6,"name":"Complete a mirrored quilt","activityId":"sewing_quilt_symmetry","hotspot":[313,174,153,77],"approach":[296,213],"interactionRadius":17}
+ ],
+ "optionalCharacterPosition":{"characterId":"lena","feet":[238,186],"facing":"down","note":"Optional idle host position in central courtyard."},
+ "propAtlas":{"asset":"assets/environments/garden_sewing/objects/prop-atlas.png","frameSize":[64,64],"columns":4,"rows":4,"frameIndices":{"watering-can":0,"seed-packet":1,"potted-seedling":2,"trowel":3,"empty-pot":4,"seed-tray":5,"measuring-tape":6,"fabric-scissors":7,"purple-fabric":8,"thread-spool":9,"sewing-machine":10,"quilt-square":11,"button-jar":12,"pincushion":13,"lavender":14,"cream-fabric":15}},
+ "notes":"Estimated collision geometry, not installed runtime physics. All math comes from native controls and authored data, not decorative pixels."
+}

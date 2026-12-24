@@ -1,0 +1,14 @@
+{
+ "locationId":"garden_sewing",
+ "displayName":"Lena's Garden & Sewing",
+ "status":"New proposed activities; not installed in game.",
+ "recommendedFirstActivity":"garden_area_perimeter",
+ "activities":[
+  {"id":"garden_seed_count","stationId":"potting","title":"Fill the seed trays","skills":["counting","multiplication"],"trays":3,"cellsPerTray":4,"answerSeeds":12,"question":"Put one seed in each of four cells in each of three trays. How many seeds are needed?","hint":"Count three groups of four."},
+  {"id":"garden_plant_spacing","stationId":"planting","title":"Space the seedlings","skills":["length","division","arrays"],"rows":3,"rowLengthMeters":"3","cellWidthMeters":"1/2","answerCellsPerRow":6,"answerSeedlings":18,"question":"Three rows are each 3 m long. Place one seedling at the center of each half-meter cell. How many fit?","hint":"3 ÷ 1/2 = 6 per row. Multiply by 3.","note":"Classroom model, not horticultural spacing guidance."},
+  {"id":"garden_area_perimeter","stationId":"bed","title":"Measure the raised bed","skills":["area","perimeter","units"],"lengthMeters":4,"widthMeters":3,"answerAreaSquareMeters":12,"answerPerimeterMeters":14,"question":"A rectangular bed is 4 m by 3 m. Find the soil surface area and the edging length.","hint":"Count 4×3 square meters; add all four side lengths."},
+  {"id":"sewing_fabric_fraction","stationId":"fabric","title":"Measure and cut fabric","skills":["fractions","subtraction","unit conversion"],"startingYards":"3/2","cutYards":"3/4","inchesPerYard":36,"answerStartingInches":54,"answerCutInches":27,"answerRemainingYards":"3/4","answerRemainingInches":27,"question":"Cut 3/4 yd from 1 1/2 yd of fabric. How many inches are cut, and how much remains?","hint":"1 yard = 36 inches. 3/4 of 36 is 27."},
+  {"id":"sewing_pattern_scale","stationId":"machine","title":"Resize the pattern","skills":["ratios","scaling"],"originalWidthInches":12,"originalHeightInches":8,"scaleFactor":"3/2","answerWidthInches":18,"answerHeightInches":12,"question":"Scale a 12 in by 8 in finished rectangle by 1 1/2. Find both new dimensions.","hint":"Multiply both dimensions by 3/2.","note":"Classroom finished pattern, not seam-allowance guidance."},
+  {"id":"sewing_quilt_symmetry","stationId":"quilt","title":"Complete a mirrored quilt","skills":["geometry","reflection","fractions"],"rows":4,"columns":4,"leftHalf":[["purple","cream"],["cream","purple"],["purple","cream"],["cream","purple"]],"answerPurpleSquares":8,"answerPurpleFraction":"1/2","question":"Fill the right half of a 4×4 quilt by reflecting the left half. What fraction is purple?","hint":"Mirror each square across the vertical center. Count purple squares out of 16.","validation":"Check each cell's reflection, not only total color count; accept equivalent fractions."}
+ ]
+}

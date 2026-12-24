@@ -1,0 +1,451 @@
+{
+  "id": "fishing_pier",
+  "displayName": "Darnell's Fishing Pier",
+  "scene": "assets/environments/fishing_pier/interior-base.png",
+  "dropInScene": "assets/scenes/fishing_pier.png",
+  "highResolutionScene": "assets/environments/fishing_pier/interior-2x.png",
+  "storefront": "assets/environments/fishing_pier/storefront.png",
+  "activityDesign": "assets/environments/fishing_pier/maps/activity-design.json",
+  "coordinateSystem": {
+    "width": 480,
+    "height": 320,
+    "origin": "top-left",
+    "unit": "logical pixel",
+    "rectangleFormat": [
+      "x",
+      "y",
+      "width",
+      "height"
+    ]
+  },
+  "player": {
+    "spawn": [
+      225,
+      255
+    ],
+    "feetCollisionRadius": 4,
+    "suggestedFrameSize": [
+      32,
+      32
+    ],
+    "frameFeetOrigin": [
+      16,
+      30
+    ]
+  },
+  "exit": {
+    "id": "shore_to_neighborhood",
+    "rect": [
+      184,
+      300,
+      85,
+      20
+    ],
+    "approach": [
+      225,
+      307
+    ],
+    "target": "neighborhood"
+  },
+  "groundRegions": [
+    [
+      49,
+      75,
+      347,
+      41
+    ],
+    [
+      46,
+      116,
+      382,
+      128
+    ],
+    [
+      184,
+      235,
+      85,
+      85
+    ]
+  ],
+  "blockedWaterSamples": [
+    [
+      12,
+      80
+    ],
+    [
+      470,
+      135
+    ],
+    [
+      230,
+      28
+    ],
+    [
+      445,
+      50
+    ],
+    [
+      15,
+      235
+    ],
+    [
+      460,
+      245
+    ],
+    [
+      100,
+      300
+    ],
+    [
+      410,
+      307
+    ]
+  ],
+  "colliders": [
+    {
+      "id": "tackle_bench",
+      "rect": [
+        51,
+        75,
+        77,
+        44
+      ]
+    },
+    {
+      "id": "measuring_bench",
+      "rect": [
+        145,
+        75,
+        92,
+        37
+      ]
+    },
+    {
+      "id": "weighing_table",
+      "rect": [
+        258,
+        75,
+        58,
+        34
+      ]
+    },
+    {
+      "id": "cooler",
+      "rect": [
+        332,
+        76,
+        34,
+        20
+      ]
+    },
+    {
+      "id": "catch_table",
+      "rect": [
+        345,
+        112,
+        83,
+        53
+      ]
+    },
+    {
+      "id": "logbook_desk",
+      "rect": [
+        335,
+        176,
+        93,
+        61
+      ]
+    },
+    {
+      "id": "entrance_left_post",
+      "rect": [
+        161,
+        231,
+        23,
+        61
+      ]
+    },
+    {
+      "id": "entrance_right_post",
+      "rect": [
+        269,
+        231,
+        21,
+        61
+      ]
+    }
+  ],
+  "objectSprites": [
+    {
+      "id": "tackle_box",
+      "asset": "assets/environments/fishing_pier/objects/scene/tackle-box.png",
+      "rect": [
+        60,
+        54,
+        38,
+        38
+      ]
+    },
+    {
+      "id": "bait_tin",
+      "asset": "assets/environments/fishing_pier/objects/scene/bait-tin.png",
+      "rect": [
+        100,
+        65,
+        24,
+        24
+      ]
+    },
+    {
+      "id": "measuring_board",
+      "asset": "assets/environments/fishing_pier/objects/scene/measuring-board.png",
+      "rect": [
+        162,
+        63,
+        61,
+        21
+      ]
+    },
+    {
+      "id": "silver_fish",
+      "asset": "assets/environments/fishing_pier/objects/scene/silver-fish.png",
+      "rect": [
+        175,
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "scale",
+      "asset": "assets/environments/fishing_pier/objects/scene/scale.png",
+      "rect": [
+        268,
+        42,
+        40,
+        40
+      ]
+    },
+    {
+      "id": "cooler",
+      "asset": "assets/environments/fishing_pier/objects/scene/cooler.png",
+      "rect": [
+        332,
+        62,
+        34,
+        34
+      ]
+    },
+    {
+      "id": "fishing_rod",
+      "asset": "assets/environments/fishing_pier/objects/scene/fishing-rod.png",
+      "rect": [
+        398,
+        49,
+        46,
+        46
+      ]
+    },
+    {
+      "id": "bobber",
+      "asset": "assets/environments/fishing_pier/objects/scene/bobber.png",
+      "rect": [
+        440,
+        72,
+        14,
+        14
+      ]
+    },
+    {
+      "id": "bucket_one",
+      "asset": "assets/environments/fishing_pier/objects/scene/bucket.png",
+      "rect": [
+        348,
+        108,
+        31,
+        31
+      ]
+    },
+    {
+      "id": "bucket_two",
+      "asset": "assets/environments/fishing_pier/objects/scene/bucket.png",
+      "rect": [
+        377,
+        108,
+        31,
+        31
+      ]
+    },
+    {
+      "id": "catch_crate",
+      "asset": "assets/environments/fishing_pier/objects/scene/catch-crate.png",
+      "rect": [
+        402,
+        113,
+        24,
+        24
+      ]
+    },
+    {
+      "id": "logbook",
+      "asset": "assets/environments/fishing_pier/objects/scene/logbook.png",
+      "rect": [
+        345,
+        166,
+        41,
+        41
+      ]
+    },
+    {
+      "id": "field_notebook",
+      "asset": "assets/environments/fishing_pier/objects/scene/field-notebook.png",
+      "rect": [
+        386,
+        180,
+        21,
+        21
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "tackle",
+      "number": 1,
+      "name": "Pack the tackle trays",
+      "activityId": "pier_tackle_count",
+      "hotspot": [
+        51,
+        61,
+        77,
+        58
+      ],
+      "approach": [
+        91,
+        135
+      ],
+      "interactionRadius": 16
+    },
+    {
+      "id": "measure",
+      "number": 2,
+      "name": "Measure the fish",
+      "activityId": "pier_length",
+      "hotspot": [
+        145,
+        56,
+        92,
+        56
+      ],
+      "approach": [
+        192,
+        129
+      ],
+      "interactionRadius": 16
+    },
+    {
+      "id": "weigh",
+      "number": 3,
+      "name": "Weigh two catches",
+      "activityId": "pier_weight",
+      "hotspot": [
+        258,
+        42,
+        58,
+        67
+      ],
+      "approach": [
+        286,
+        126
+      ],
+      "interactionRadius": 16
+    },
+    {
+      "id": "cast",
+      "number": 4,
+      "name": "Predict and cast",
+      "activityId": "pier_probability",
+      "hotspot": [
+        376,
+        49,
+        78,
+        53
+      ],
+      "approach": [
+        377,
+        99
+      ],
+      "interactionRadius": 14
+    },
+    {
+      "id": "buckets",
+      "number": 5,
+      "name": "Sort and count catches",
+      "activityId": "pier_catch_count",
+      "hotspot": [
+        345,
+        108,
+        83,
+        57
+      ],
+      "approach": [
+        327,
+        143
+      ],
+      "interactionRadius": 16
+    },
+    {
+      "id": "logbook",
+      "number": 6,
+      "name": "Read the fishing log",
+      "activityId": "pier_logbook",
+      "hotspot": [
+        335,
+        166,
+        93,
+        71
+      ],
+      "approach": [
+        319,
+        206
+      ],
+      "interactionRadius": 14
+    }
+  ],
+  "optionalCharacterPosition": {
+    "characterId": "darnell",
+    "feet": [
+      231,
+      174
+    ],
+    "facing": "down",
+    "note": "Optional idle host position on central deck; not a blocking collider."
+  },
+  "propAtlas": {
+    "asset": "assets/environments/fishing_pier/objects/prop-atlas.png",
+    "frameSize": [
+      64,
+      64
+    ],
+    "columns": 4,
+    "rows": 4,
+    "frameIndices": {
+      "fishing-rod": 0,
+      "bobber": 1,
+      "tackle-box": 2,
+      "bait-tin": 3,
+      "silver-fish": 4,
+      "blue-fish": 5,
+      "golden-fish": 6,
+      "measuring-board": 7,
+      "scale": 8,
+      "bucket": 9,
+      "logbook": 10,
+      "cooler": 11,
+      "catch-crate": 12,
+      "landing-net": 13,
+      "hook": 14,
+      "field-notebook": 15
+    }
+  },
+  "notes": "Estimated geometric map, no walkable water. The bobber is decorative water art, not a movement target. All six activity IDs are new; integration and in-game physics not yet tested. Ground rectangles deliberately conservative near diagonal rails."
+}

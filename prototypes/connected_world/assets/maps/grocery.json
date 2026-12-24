@@ -1,0 +1,389 @@
+{
+  "id": "grocery",
+  "displayName": "Grocery Run",
+  "scene": "assets/environments/grocery/interior-base.png",
+  "highResolutionScene": "assets/environments/grocery/interior-2x.png",
+  "storefront": "assets/environments/grocery/storefront.png",
+  "coordinateSystem": {
+    "width": 480,
+    "height": 320,
+    "origin": "top-left",
+    "unit": "logical pixel",
+    "rectangleFormat": [
+      "x",
+      "y",
+      "width",
+      "height"
+    ]
+  },
+  "player": {
+    "spawn": [
+      240,
+      282
+    ],
+    "feetCollisionRadius": 4,
+    "suggestedFrameSize": [
+      32,
+      32
+    ],
+    "frameFeetOrigin": [
+      16,
+      30
+    ]
+  },
+  "exit": {
+    "id": "door_to_neighborhood",
+    "rect": [
+      191,
+      303,
+      78,
+      17
+    ],
+    "approach": [
+      240,
+      306
+    ],
+    "target": "neighborhood"
+  },
+  "groundRegions": [
+    [
+      12,
+      80,
+      455,
+      208
+    ],
+    [
+      191,
+      270,
+      78,
+      50
+    ]
+  ],
+  "colliders": [
+    {
+      "id": "left_window_base",
+      "rect": [
+        12,
+        80,
+        38,
+        20
+      ]
+    },
+    {
+      "id": "produce_display",
+      "rect": [
+        10,
+        99,
+        80,
+        133
+      ]
+    },
+    {
+      "id": "aisle_left",
+      "rect": [
+        154,
+        101,
+        41,
+        115
+      ]
+    },
+    {
+      "id": "aisle_right",
+      "rect": [
+        251,
+        101,
+        43,
+        115
+      ]
+    },
+    {
+      "id": "weighing_counter",
+      "rect": [
+        357,
+        101,
+        92,
+        39
+      ]
+    },
+    {
+      "id": "checkout_counter",
+      "rect": [
+        340,
+        186,
+        124,
+        46
+      ]
+    },
+    {
+      "id": "lower_left_plant",
+      "rect": [
+        9,
+        231,
+        35,
+        58
+      ]
+    },
+    {
+      "id": "lower_right_plant",
+      "rect": [
+        435,
+        232,
+        33,
+        57
+      ]
+    },
+    {
+      "id": "entry_left_post_and_flowers",
+      "rect": [
+        143,
+        269,
+        48,
+        37
+      ]
+    },
+    {
+      "id": "entry_right_post_and_flowers",
+      "rect": [
+        269,
+        269,
+        50,
+        37
+      ]
+    }
+  ],
+  "objectSprites": [
+    {
+      "id": "small_oats",
+      "asset": "assets/environments/grocery/objects/scene/oats-small.png",
+      "rect": [
+        284,
+        31,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "large_oats",
+      "asset": "assets/environments/grocery/objects/scene/oats-large.png",
+      "rect": [
+        308,
+        30,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "produce_scale",
+      "asset": "assets/environments/grocery/objects/scene/scale.png",
+      "rect": [
+        381,
+        81,
+        40,
+        40
+      ]
+    },
+    {
+      "id": "cash_register",
+      "asset": "assets/environments/grocery/objects/scene/register.png",
+      "rect": [
+        353,
+        170,
+        40,
+        40
+      ]
+    },
+    {
+      "id": "coupon_ticket",
+      "asset": "assets/environments/grocery/objects/scene/coupon.png",
+      "rect": [
+        401,
+        184,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "reusable_bag",
+      "asset": "assets/environments/grocery/objects/scene/tote.png",
+      "rect": [
+        423,
+        171,
+        36,
+        36
+      ]
+    },
+    {
+      "id": "basket_pickup",
+      "asset": "assets/environments/grocery/objects/scene/basket.png",
+      "rect": [
+        205,
+        237,
+        24,
+        24
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "produce",
+      "name": "Produce display",
+      "number": 1,
+      "hotspot": [
+        10,
+        99,
+        80,
+        133
+      ],
+      "approach": [
+        105,
+        170
+      ],
+      "interactionRadius": 16,
+      "plannedSkills": [
+        "counting",
+        "multiplication",
+        "quantity comparison"
+      ],
+      "activityId": null,
+      "status": "proposed"
+    },
+    {
+      "id": "pantry",
+      "name": "Compare oats",
+      "number": 2,
+      "hotspot": [
+        282,
+        30,
+        58,
+        48
+      ],
+      "approach": [
+        312,
+        91
+      ],
+      "interactionRadius": 16,
+      "skills": [
+        "unit rates",
+        "percentages"
+      ],
+      "activityId": "grocery",
+      "status": "existing activity; new station wiring required"
+    },
+    {
+      "id": "weighing",
+      "name": "Weigh produce",
+      "number": 3,
+      "hotspot": [
+        357,
+        81,
+        92,
+        59
+      ],
+      "approach": [
+        409,
+        155
+      ],
+      "interactionRadius": 16,
+      "plannedSkills": [
+        "measurement",
+        "unit rates"
+      ],
+      "activityId": null,
+      "status": "proposed"
+    },
+    {
+      "id": "basket",
+      "name": "Shopping basket",
+      "number": 4,
+      "hotspot": [
+        205,
+        237,
+        24,
+        24
+      ],
+      "approach": [
+        240,
+        246
+      ],
+      "interactionRadius": 16,
+      "plannedSkills": [
+        "budgeting",
+        "addition",
+        "subtraction"
+      ],
+      "activityId": null,
+      "status": "proposed"
+    },
+    {
+      "id": "coupons",
+      "name": "Coupon station",
+      "number": 5,
+      "hotspot": [
+        394,
+        181,
+        29,
+        40
+      ],
+      "approach": [
+        409,
+        246
+      ],
+      "interactionRadius": 16,
+      "plannedSkills": [
+        "percentages",
+        "money"
+      ],
+      "activityId": null,
+      "status": "proposed"
+    },
+    {
+      "id": "checkout",
+      "name": "Checkout",
+      "number": 6,
+      "hotspot": [
+        340,
+        166,
+        53,
+        66
+      ],
+      "approach": [
+        372,
+        246
+      ],
+      "interactionRadius": 16,
+      "plannedSkills": [
+        "money",
+        "addition",
+        "subtraction",
+        "change"
+      ],
+      "activityId": null,
+      "status": "proposed"
+    }
+  ],
+  "propAtlas": {
+    "asset": "assets/environments/grocery/objects/prop-atlas.png",
+    "frameSize": [
+      64,
+      64
+    ],
+    "columns": 4,
+    "rows": 3,
+    "frameIndices": {
+      "basket": 0,
+      "oats-small": 1,
+      "oats-large": 2,
+      "scale": 3,
+      "coupon": 4,
+      "apple": 5,
+      "orange": 6,
+      "carrots": 7,
+      "price-tag": 8,
+      "register": 9,
+      "tote": 10,
+      "coins": 11
+    }
+  },
+  "notes": "Coordinates estimated from the standalone interior; colliders and reachable approach points verified with a 4-logical-pixel foot radius on a logical pixel grid. Gameplay integration and rendering are not tested. All non-pantry station activities are proposed.",
+  "dropInScene": "assets/scenes/grocery.png"
+}

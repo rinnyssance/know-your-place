@@ -11,6 +11,10 @@ This document defines the intended experience, educational design, visual direct
 
 **Implementation note — December 16, 2026:** M1 Corner Store behavior and M2 simple local presentation are implemented with Python/Tkinter and temporary shapes. The owner subsequently authorized two additional playable buildings: Grocery Run for unit-price comparison with a 20% coupon, and The Kitchen for measuring cups/spoons and dimensional analysis. These selected M3 contexts are implemented with independent session progress. Around the Clock, connected quests, movement, and M4–M6 remain unimplemented. Course submission compatibility remains open; Tkinter is a provisional local adapter. See [runtime notes](RUNTIME.md) and the [artwork brief](ART_BRIEF.md). Learner comprehension has not yet been evaluated.
 
+## Update — December 23, 2026
+
+The first playable branch was merged to main on December 16. The owner subsequently approved original art for Malik, Jade, Darnell, Tami and Lena; six location environments; a connected map; an expandable narrative; audio and constrained randomized math for grades 3–8. The existing root game still has three playable lessons. The [current phased integration roadmap](ROADMAP.md) and [world/curriculum design](WORLD_AND_CURRICULUM.md) extend this design, not a claim that the newer scope is implemented. The separately staged reference prototype and audio files may be integrated incrementally while preserving the first-playable lessons and educational principles. Where prior text says the newer scope was deferred, this is the subsequent owner-approved direction; implementation requires focused tasks, tests and review.
+
 ## 1. Product vision
 
 Know Your Place is a cozy neighborhood adventure game that happens to teach mathematics. Players explore familiar places, make decisions, help residents, and accomplish everyday goals. Mathematics is the tool they use to navigate the world, not an interruption to it.
@@ -446,3 +450,4 @@ Update this GDD as decisions are approved and distinguish proposals from verifie
 ---
 
 © 2026 Rinnyssance. All rights reserved.
+

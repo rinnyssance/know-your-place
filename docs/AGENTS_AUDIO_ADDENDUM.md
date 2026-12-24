@@ -1,0 +1,9 @@
+# Proposed AGENTS.md additions — Know Your Place
+
+Historical proposed additions retained for reference. The root AGENTS.md now incorporates these rules; do not overwrite it.
+
+- Preserve Erin Joel Moore's original creative direction, approved character designs, existing lessons, and environment assets. Use the established world/location IDs and extend data-driven registries; do not rebuild working code blindly.
+- Generate randomized grade-appropriate problems for grades 3–8 with tested constraints and exact answers. Keep active parameters stable across hints, retries and return visits; fresh rounds alone generate new problems.
+- Before importing any art, font, sound, music, code dependency or educational reference, verify its source and applicable license. Prefer CC0 for third-party sounds. Mark generated project material as AI-assisted and avoid treating it as CC0 unless explicitly dedicated. Update the root README.md with per-asset creator, source, license/link and modifications; maintain a machine-readable manifest as well. Credit owner, collaborators, tools and actual dependencies without inventing sources or roles.
+- Read `audio_manifest.json`, `docs/ROADMAP.md`, and the credits table before changing sound. Honor location soundscapes, event names and settings; no mandatory sound, no harsh wrong-answer buzzer, no runtime downloads, no audio-generated changes to the learning state. Keep market background conversation alternative off until owner review. Audio should fail quietly if the mixer/device is absent.
+- Use separate branch/PR milestones and tests. The owner has approved publication of the nine source packs to the existing public repo; do not commit any other private source material, publish additional artwork or change visibility without owner approval. Verify actual graphical/audio playability on a compatible machine; distinguish automated checks from human listening.

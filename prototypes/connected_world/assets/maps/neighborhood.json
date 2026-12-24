@@ -1,0 +1,37 @@
+{
+ "id":"neighborhood","displayName":"Neighborhood Commons",
+ "coordinateSystem":{"width":960,"height":640,"origin":"top-left","unit":"logical pixel","rectangleFormat":["x","y","width","height"]},
+ "player":{"spawn":[392,585],"feetCollisionRadius":4,"suggestedFrameSize":[32,32],"frameFeetOrigin":[16,30]},
+ "groundRegions":[
+  [30,191,718,30],
+  [225,215,24,221],[532,215,25,233],[724,215,25,215],
+  [31,397,218,35],[532,397,217,35],
+  [249,221,285,235],[225,429,332,45],[371,465,49,175],
+  [740,311,50,38]
+ ],
+ "colliders":[
+  {"id":"plaza_tree_and_bed","rect":[341,236,93,155]},
+  {"id":"northwest_plaza_garden","rect":[251,223,78,63]},
+  {"id":"northeast_plaza_garden","rect":[452,223,73,63]},
+  {"id":"bench_nw","rect":[303,303,47,29]},
+  {"id":"bench_ne","rect":[437,303,48,29]},
+  {"id":"bench_sw","rect":[304,379,48,35]},
+  {"id":"bench_se","rect":[437,379,49,35]},
+  {"id":"planters_west_1","rect":[271,331,35,44]},
+  {"id":"planters_west_2","rect":[271,392,40,45]},
+  {"id":"planters_east_1","rect":[482,331,36,44]},
+  {"id":"planters_east_2","rect":[482,392,40,45]},
+  {"id":"lamp_west_side","rect":[295,184,15,16]},
+  {"id":"lamp_east_side","rect":[732,185,15,16]}
+ ],
+ "portals":[
+  {"id":"garden_sewing","name":"Lena's Garden & Sewing","approach":[141,204],"return":[141,207],"radius":16,"target":"garden_sewing"},
+  {"id":"grocery","name":"Grocery Run","approach":[410,204],"return":[410,207],"radius":16,"target":"grocery"},
+  {"id":"kitchen","name":"Tami's Kitchen","approach":[639,204],"return":[639,207],"radius":16,"target":"kitchen"},
+  {"id":"corner_store","name":"Corner Store","approach":[141,406],"return":[141,411],"radius":16,"target":"corner_store"},
+  {"id":"music_studio","name":"Jade's Music Studio","approach":[641,406],"return":[641,411],"radius":16,"target":"music_studio"},
+  {"id":"fishing_pier","name":"Darnell's Fishing Pier","approach":[774,331],"return":[771,331],"radius":13,"target":"fishing_pier","note":"Dock entrance portal on connected boardwalk before narrow decorative front rails."}
+ ],
+ "futureExpansion":[{"id":"vacant_southeast_plot","rect":[741,498,151,77],"status":"reserved for future character/shop; non-walkable"}],
+ "notes":"Draft world layout with conservative walkable regions, approximate colliders and portal approach/return points. Not a finalized collision map for the repository. No water, houses, or shop interiors are walkable from the overworld."
+}

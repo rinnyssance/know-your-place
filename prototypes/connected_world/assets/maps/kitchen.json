@@ -1,0 +1,462 @@
+{
+  "id": "kitchen",
+  "displayName": "Tami's Kitchen",
+  "scene": "assets/environments/kitchen/interior-base.png",
+  "dropInScene": "assets/scenes/kitchen.png",
+  "highResolutionScene": "assets/environments/kitchen/interior-2x.png",
+  "storefront": "assets/environments/kitchen/storefront.png",
+  "coordinateSystem": {
+    "width": 480,
+    "height": 320,
+    "origin": "top-left",
+    "unit": "logical pixel",
+    "rectangleFormat": [
+      "x",
+      "y",
+      "width",
+      "height"
+    ]
+  },
+  "player": {
+    "spawn": [
+      240,
+      282
+    ],
+    "feetCollisionRadius": 4,
+    "suggestedFrameSize": [
+      32,
+      32
+    ],
+    "frameFeetOrigin": [
+      16,
+      30
+    ]
+  },
+  "exit": {
+    "id": "door_to_neighborhood",
+    "rect": [
+      203,
+      303,
+      72,
+      17
+    ],
+    "approach": [
+      240,
+      306
+    ],
+    "target": "neighborhood"
+  },
+  "groundRegions": [
+    [
+      13,
+      119,
+      453,
+      165
+    ],
+    [
+      203,
+      267,
+      72,
+      53
+    ]
+  ],
+  "colliders": [
+    {
+      "id": "upper_left_wall",
+      "rect": [
+        13,
+        119,
+        46,
+        17
+      ]
+    },
+    {
+      "id": "left_storage_shelf",
+      "rect": [
+        12,
+        134,
+        54,
+        108
+      ]
+    },
+    {
+      "id": "prep_island",
+      "rect": [
+        178,
+        158,
+        124,
+        66
+      ]
+    },
+    {
+      "id": "recipe_nook",
+      "rect": [
+        416,
+        119,
+        53,
+        23
+      ]
+    },
+    {
+      "id": "serving_counter",
+      "rect": [
+        424,
+        139,
+        46,
+        101
+      ]
+    },
+    {
+      "id": "lower_left_plant",
+      "rect": [
+        8,
+        237,
+        42,
+        48
+      ]
+    },
+    {
+      "id": "lower_right_plant",
+      "rect": [
+        422,
+        225,
+        49,
+        60
+      ]
+    },
+    {
+      "id": "entry_left_post_flowers",
+      "rect": [
+        146,
+        267,
+        57,
+        40
+      ]
+    },
+    {
+      "id": "entry_right_post_flowers",
+      "rect": [
+        275,
+        267,
+        55,
+        40
+      ]
+    }
+  ],
+  "objectSprites": [
+    {
+      "id": "flour",
+      "asset": "assets/environments/kitchen/objects/scene/flour.png",
+      "rect": [
+        120,
+        60,
+        28,
+        28
+      ]
+    },
+    {
+      "id": "oil",
+      "asset": "assets/environments/kitchen/objects/scene/oil.png",
+      "rect": [
+        153,
+        60,
+        28,
+        28
+      ]
+    },
+    {
+      "id": "measuring_cup",
+      "asset": "assets/environments/kitchen/objects/scene/measuring-cup.png",
+      "rect": [
+        198,
+        55,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "teaspoon",
+      "asset": "assets/environments/kitchen/objects/scene/teaspoon.png",
+      "rect": [
+        231,
+        65,
+        24,
+        24
+      ]
+    },
+    {
+      "id": "tablespoon",
+      "asset": "assets/environments/kitchen/objects/scene/tablespoon.png",
+      "rect": [
+        254,
+        61,
+        28,
+        28
+      ]
+    },
+    {
+      "id": "saucepan",
+      "asset": "assets/environments/kitchen/objects/scene/saucepan.png",
+      "rect": [
+        297,
+        52,
+        36,
+        36
+      ]
+    },
+    {
+      "id": "timer",
+      "asset": "assets/environments/kitchen/objects/scene/timer.png",
+      "rect": [
+        340,
+        62,
+        28,
+        28
+      ]
+    },
+    {
+      "id": "cutting_board",
+      "asset": "assets/environments/kitchen/objects/scene/cutting-board.png",
+      "rect": [
+        189,
+        151,
+        40,
+        40
+      ]
+    },
+    {
+      "id": "lemon",
+      "asset": "assets/environments/kitchen/objects/scene/lemon.png",
+      "rect": [
+        225,
+        155,
+        28,
+        28
+      ]
+    },
+    {
+      "id": "half_lemon",
+      "asset": "assets/environments/kitchen/objects/scene/half-lemon.png",
+      "rect": [
+        239,
+        163,
+        22,
+        22
+      ]
+    },
+    {
+      "id": "mixing_bowl",
+      "asset": "assets/environments/kitchen/objects/scene/mixing-bowl.png",
+      "rect": [
+        262,
+        150,
+        36,
+        36
+      ]
+    },
+    {
+      "id": "recipe_card",
+      "asset": "assets/environments/kitchen/objects/scene/recipe-card.png",
+      "rect": [
+        428,
+        89,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "plated_meal",
+      "asset": "assets/environments/kitchen/objects/scene/plated-meal.png",
+      "rect": [
+        432,
+        155,
+        32,
+        32
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "pantry",
+      "name": "Collect ingredients",
+      "number": 1,
+      "hotspot": [
+        112,
+        24,
+        73,
+        94
+      ],
+      "approach": [
+        147,
+        133
+      ],
+      "interactionRadius": 16,
+      "plannedSkills": [
+        "counting",
+        "quantities"
+      ],
+      "activityId": null,
+      "status": "proposed"
+    },
+    {
+      "id": "measure",
+      "name": "Measure lemon juice",
+      "number": 2,
+      "hotspot": [
+        185,
+        55,
+        105,
+        63
+      ],
+      "approach": [
+        240,
+        135
+      ],
+      "interactionRadius": 16,
+      "skills": [
+        "fractions",
+        "volume conversions",
+        "dimensional analysis"
+      ],
+      "activityId": "kitchen",
+      "status": "existing activity; station wiring required"
+    },
+    {
+      "id": "prep",
+      "name": "Adjust recipe quantities",
+      "number": 3,
+      "hotspot": [
+        178,
+        150,
+        124,
+        74
+      ],
+      "approach": [
+        240,
+        239
+      ],
+      "interactionRadius": 16,
+      "plannedSkills": [
+        "fractions",
+        "ratios",
+        "multiplication"
+      ],
+      "activityId": null,
+      "status": "proposed"
+    },
+    {
+      "id": "stove",
+      "name": "Cooking time",
+      "number": 4,
+      "hotspot": [
+        290,
+        52,
+        78,
+        66
+      ],
+      "approach": [
+        317,
+        135
+      ],
+      "interactionRadius": 16,
+      "plannedSkills": [
+        "elapsed time"
+      ],
+      "activityId": null,
+      "status": "proposed"
+    },
+    {
+      "id": "recipe",
+      "name": "Recipe nook",
+      "number": 5,
+      "hotspot": [
+        416,
+        89,
+        53,
+        53
+      ],
+      "approach": [
+        398,
+        135
+      ],
+      "interactionRadius": 16,
+      "plannedSkills": [
+        "recipe reading",
+        "ratios"
+      ],
+      "activityId": null,
+      "status": "proposed"
+    },
+    {
+      "id": "serve",
+      "name": "Serve equal portions",
+      "number": 6,
+      "hotspot": [
+        424,
+        139,
+        46,
+        101
+      ],
+      "approach": [
+        408,
+        188
+      ],
+      "interactionRadius": 14,
+      "plannedSkills": [
+        "division",
+        "fractions"
+      ],
+      "activityId": null,
+      "status": "proposed"
+    }
+  ],
+  "optionalCharacterPosition": {
+    "characterId": "tami",
+    "feet": [
+      324,
+      203
+    ],
+    "facing": "left",
+    "note": "Optional idle host position to the right of the prep island; not a blocking collider. Avoid duplicating props in cooking poses."
+  },
+  "activityData": {
+    "existingActivityId": "kitchen",
+    "ingredient": "lemon juice",
+    "requiredCups": {
+      "numerator": 1,
+      "denominator": 4
+    },
+    "tablespoonsPerCup": 16,
+    "teaspoonsPerTablespoon": 3,
+    "expectedTeaspoons": 12,
+    "notes": "Use existing exact activity validation, reference units and equivalent numeric teaspoon responses."
+  },
+  "propAtlas": {
+    "asset": "assets/environments/kitchen/objects/prop-atlas.png",
+    "frameSize": [
+      64,
+      64
+    ],
+    "columns": 4,
+    "rows": 4,
+    "frameIndices": {
+      "lemon": 0,
+      "measuring-cup": 1,
+      "teaspoon": 2,
+      "tablespoon": 3,
+      "mixing-bowl": 4,
+      "flour": 5,
+      "egg": 6,
+      "wooden-spoon": 7,
+      "saucepan": 8,
+      "plated-meal": 9,
+      "recipe-card": 10,
+      "timer": 11,
+      "cutting-board": 12,
+      "oil": 13,
+      "whisk": 14,
+      "half-lemon": 15
+    }
+  },
+  "notes": "Estimated visual collision rectangles checked on a logical pixel grid. These are asset handoff coordinates; render, test and refine in actual game. Non-measuring activities and movement are proposed, not implemented."
+}

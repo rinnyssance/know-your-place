@@ -132,3 +132,17 @@ Do not overwrite user work, expose secrets, perform destructive Git operations, 
 © 2026 Rinnyssance. All rights reserved.
 
 Do not add MIT or other open-source license text, imply that the project is open source, or grant reuse permissions without the owner's explicit approval. Do not introduce third-party code or artwork without checking its license and documenting required attribution. Public repository visibility is not permission to relicense the project.
+
+
+
+## Owner-approved next phase (December 23, 2026)
+
+The owner has now requested the original five-character set, six interiors, connected neighborhood, optional audio, cohesive growing character stories and randomized grade 3–8 math. This approves source asset intake and a phased roadmap; it does not authorize every implementation milestone or technology migration in one change. The main branch contains the first playable lessons (PR #1 merged). The central GDD remains the historical foundation; read docs/ROADMAP.md, docs/WORLD_AND_CURRICULUM.md, audio_manifest.json and the credits before the next targeted implementation. Preserve base-ten strategy, optional alternatives, exact-answer semantics and existing tests.
+
+Maintain the seven stable location IDs from the connected-world reference prototype and keep the existing game entry point intact while integrating an approved vertical slice. The separate prototype is reference code, not an installed update. Use tested data-driven grade/skill/context problem templates; for new rounds generate fresh constrained values, preserve the active problem during hints, retries, re-entry and reload, accept equivalent answers and clearly label units. Treat story/dialogue as optional and extensible; no compulsory countdown or punishment. Do not hardcode a player's age or invent established character relatives.
+
+Before adding any asset, dependency, font, music, sound or educational resource, verify provenance and applicable licensing. Update root README.md with the full creator/source/license and modification notes, even when attribution isn't required; keep file-by-file provenance in docs/ASSET_INVENTORY.json and per-audio metadata in audio_manifest.json. Artistically original AI-assisted assets are marked as such, not automatically CC0. Preserve all existing rights; no open-source license or blanket public-domain declaration. Use original references, not copied proprietary assets. The owner authorized publication of these approved source packs to the existing public repository; this does not authorize changing repository visibility, releasing other private assets or deploying.
+
+Audio is optional; use the proposed semantic event hooks and independent volume/mute controls; no delay or re-roll from audio, no harsh incorrect-answer buzzer, no runtime network fetch, no audio-only math feedback. The market-room alternative is OFF pending listening review; the default remains quiet room tone. Test fallback if no mixer/device exists. Human GUI and audio playtesting precede any release.
+
+Keep original source archive branch separate from the day-to-day development branch; use checked runtime files and archive index/restore script. Review source and tests, follow focused PR gates, don't blindly replace first playable code, and report actual verification and limitations. The source archive contains earlier source packs, including superseded candidates; select production assets using the current manifest and owner-approved designs.

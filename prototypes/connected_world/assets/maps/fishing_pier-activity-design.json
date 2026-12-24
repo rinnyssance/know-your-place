@@ -1,0 +1,82 @@
+{
+  "locationId": "fishing_pier",
+  "displayName": "Darnell's Fishing Pier",
+  "implementationStatus": "Six proposed activities and standalone probability model; not installed in the game.",
+  "recommendedFirstActivity": "pier_probability",
+  "activities": [
+    {
+      "id": "pier_tackle_count",
+      "stationId": "tackle",
+      "title": "Pack the tackle trays",
+      "skills": ["counting", "equal groups", "multiplication"],
+      "trayCount": 4,
+      "floatsPerTray": 6,
+      "answerFloats": 24,
+      "question": "Put six floats in each of four trays. How many floats are there altogether?",
+      "hint": "Count four equal groups of six: 6 + 6 + 6 + 6."
+    },
+    {
+      "id": "pier_length",
+      "stationId": "measure",
+      "title": "Measure the fish",
+      "skills": ["length", "rounding", "unit conversion"],
+      "measuredCentimeters": 28,
+      "roundToCm": 10,
+      "answerRoundedCm": 30,
+      "millimetersPerCentimeter": 10,
+      "answerMillimeters": 280,
+      "question": "A simulated fish measures 28 cm. Round to the nearest ten centimeters, then convert its exact length to millimeters.",
+      "hint": "28 is closer to 30 than 20. Each centimeter contains 10 millimeters, so 28 cm = 280 mm.",
+      "note": "Use a native ruler with mathematically accurate ticks and labels. The decorative sprite is not a calibrated instrument."
+    },
+    {
+      "id": "pier_weight",
+      "stationId": "weigh",
+      "title": "Weigh two catches",
+      "skills": ["decimals", "addition", "weight"],
+      "weightsLb": ["1.25", "0.75"],
+      "answerTotalLb": "2",
+      "question": "One simulated fish weighs 1.25 lb and another weighs 0.75 lb. What is their combined weight?",
+      "hint": "Add the hundredths, tenths and ones or combine 125 hundredths plus 75 hundredths."
+    },
+    {
+      "id": "pier_probability",
+      "stationId": "cast",
+      "title": "Predict and cast",
+      "skills": ["theoretical probability", "experimental frequency", "fractions", "percent"],
+      "catchModel": "Ten equally likely virtual tickets sampled independently with replacement. Every classroom cast returns one of three invented fish-color categories. These probabilities are fictional and not biological or real-world fishing estimates.",
+      "tickets": {"silver": 5, "blue": 3, "golden": 2},
+      "targetFish": "blue",
+      "answerProbability": "3/10",
+      "answerPercent": 30,
+      "trialCount": 10,
+      "question": "Three of the ten equally likely catch tickets are blue. What is the probability of a blue fish on any one cast? Predict, then simulate ten independent casts.",
+      "hint": "Divide the three blue tickets by all ten tickets: 3/10 = 30%.",
+      "validation": "Accept an equivalent exact fraction, decimal, or percent. Do not grade the random results against 30%; use observed counts to calculate experimental frequency. Every cast replaces its ticket."
+    },
+    {
+      "id": "pier_catch_count",
+      "stationId": "buckets",
+      "title": "Sort and count the catches",
+      "skills": ["addition", "subtraction", "sorting"],
+      "initialCounts": {"blue": 8, "silver": 5},
+      "additionalGolden": 3,
+      "releasedSilver": 4,
+      "answerRemaining": 12,
+      "question": "There are eight blue and five silver virtual catches. Add three golden fish and release four silver fish. How many remain?",
+      "hint": "Start with 8 + 5, add 3, then subtract 4. You can also count the three groups after the release."
+    },
+    {
+      "id": "pier_logbook",
+      "stationId": "logbook",
+      "title": "Read the fishing log",
+      "skills": ["data collection", "bar graphs", "mean"],
+      "sampleSessionCounts": [3, 5, 4, 2],
+      "answerTotal": 14,
+      "answerMean": "7/2",
+      "question": "The four practice sessions recorded 3, 5, 4 and 2 catches. Find the total and the mean per session.",
+      "hint": "Add all four values and divide by the four sessions. The mean may be a fraction even when each count is a whole number.",
+      "note": "Label the authored example separately from learner-recorded simulation results; optionally compute graphs and summary statistics for actual trials."
+    }
+  ]
+}

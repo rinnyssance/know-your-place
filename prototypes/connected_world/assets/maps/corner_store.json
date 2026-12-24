@@ -1,0 +1,405 @@
+{
+  "id": "corner_store",
+  "displayName": "Corner Store",
+  "scene": "assets/environments/corner_store/interior-base.png",
+  "dropInScene": "assets/scenes/corner_store.png",
+  "highResolutionScene": "assets/environments/corner_store/interior-2x.png",
+  "storefront": "assets/environments/corner_store/storefront.png",
+  "coordinateSystem": {
+    "width": 480,
+    "height": 320,
+    "origin": "top-left",
+    "unit": "logical pixel",
+    "rectangleFormat": [
+      "x",
+      "y",
+      "width",
+      "height"
+    ]
+  },
+  "player": {
+    "spawn": [
+      221,
+      278
+    ],
+    "feetCollisionRadius": 4,
+    "suggestedFrameSize": [
+      32,
+      32
+    ],
+    "frameFeetOrigin": [
+      16,
+      30
+    ]
+  },
+  "exit": {
+    "id": "door_to_neighborhood",
+    "rect": [
+      188,
+      303,
+      68,
+      17
+    ],
+    "approach": [
+      221,
+      306
+    ],
+    "target": "neighborhood"
+  },
+  "groundRegions": [
+    [
+      12,
+      104,
+      454,
+      177
+    ],
+    [
+      188,
+      263,
+      68,
+      57
+    ]
+  ],
+  "colliders": [
+    {
+      "id": "cooler",
+      "rect": [
+        11,
+        108,
+        58,
+        141
+      ]
+    },
+    {
+      "id": "apple_crate",
+      "rect": [
+        81,
+        80,
+        37,
+        27
+      ]
+    },
+    {
+      "id": "snack_island",
+      "rect": [
+        114,
+        126,
+        50,
+        114
+      ]
+    },
+    {
+      "id": "restocking_shelf",
+      "rect": [
+        369,
+        103,
+        79,
+        19
+      ]
+    },
+    {
+      "id": "checkout_counter",
+      "rect": [
+        279,
+        160,
+        184,
+        72
+      ]
+    },
+    {
+      "id": "counter_back_plant",
+      "rect": [
+        422,
+        131,
+        39,
+        40
+      ]
+    },
+    {
+      "id": "entry_left_plant",
+      "rect": [
+        11,
+        226,
+        43,
+        57
+      ]
+    },
+    {
+      "id": "entry_right_plant",
+      "rect": [
+        422,
+        211,
+        49,
+        72
+      ]
+    },
+    {
+      "id": "left_entry_post_flowers",
+      "rect": [
+        129,
+        263,
+        59,
+        44
+      ]
+    },
+    {
+      "id": "right_entry_post_flowers",
+      "rect": [
+        256,
+        263,
+        59,
+        44
+      ]
+    }
+  ],
+  "objectSprites": [
+    {
+      "id": "biscuit",
+      "asset": "assets/environments/corner_store/objects/scene/biscuit.png",
+      "rect": [
+        193,
+        62,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "apple",
+      "asset": "assets/environments/corner_store/objects/scene/apple.png",
+      "rect": [
+        276,
+        62,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "basket",
+      "asset": "assets/environments/corner_store/objects/scene/basket.png",
+      "rect": [
+        283,
+        156,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "cash_register",
+      "asset": "assets/environments/corner_store/objects/scene/register.png",
+      "rect": [
+        315,
+        145,
+        40,
+        40
+      ]
+    },
+    {
+      "id": "receipt",
+      "asset": "assets/environments/corner_store/objects/scene/receipt.png",
+      "rect": [
+        358,
+        163,
+        24,
+        24
+      ]
+    },
+    {
+      "id": "coin_tray",
+      "asset": "assets/environments/corner_store/objects/scene/coin-tray.png",
+      "rect": [
+        381,
+        150,
+        44,
+        44
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "snack_shelf",
+      "name": "Select two snacks",
+      "number": 1,
+      "hotspot": [
+        170,
+        61,
+        145,
+        42
+      ],
+      "approach": [
+        235,
+        116
+      ],
+      "interactionRadius": 16,
+      "skills": [
+        "addition",
+        "place value"
+      ],
+      "activityId": "corner_store",
+      "status": "existing activity; station wiring required"
+    },
+    {
+      "id": "register",
+      "name": "Find the purchase total",
+      "number": 2,
+      "hotspot": [
+        310,
+        145,
+        46,
+        50
+      ],
+      "approach": [
+        335,
+        247
+      ],
+      "interactionRadius": 14,
+      "skills": [
+        "addition",
+        "regrouping",
+        "mental arithmetic"
+      ],
+      "activityId": "corner_store",
+      "status": "existing activity; station wiring required"
+    },
+    {
+      "id": "coin_tray",
+      "name": "Count coins",
+      "number": 3,
+      "hotspot": [
+        381,
+        150,
+        44,
+        45
+      ],
+      "approach": [
+        405,
+        247
+      ],
+      "interactionRadius": 14,
+      "skills": [
+        "coin denominations",
+        "equivalent amounts"
+      ],
+      "activityId": "corner_store",
+      "mode": "show_coins",
+      "status": "existing optional aid; station wiring required"
+    },
+    {
+      "id": "change",
+      "name": "Calculate change",
+      "number": 4,
+      "hotspot": [
+        356,
+        160,
+        25,
+        35
+      ],
+      "approach": [
+        370,
+        247
+      ],
+      "interactionRadius": 14,
+      "plannedSkills": [
+        "subtraction",
+        "money"
+      ],
+      "activityId": null,
+      "status": "proposed"
+    },
+    {
+      "id": "restock",
+      "name": "Restock shelves",
+      "number": 5,
+      "hotspot": [
+        369,
+        25,
+        79,
+        97
+      ],
+      "approach": [
+        397,
+        135
+      ],
+      "interactionRadius": 16,
+      "plannedSkills": [
+        "grouping",
+        "multiplication"
+      ],
+      "activityId": null,
+      "status": "proposed"
+    }
+  ],
+  "optionalCharacterPosition": {
+    "characterId": "malik",
+    "feet": [
+      244,
+      251
+    ],
+    "facing": "down",
+    "note": "Use only if Malik is not the selected player character. Optional greeting point; not a physical collider."
+  },
+  "coinDenominations": [
+    {
+      "valueCents": 1,
+      "name": "Penny",
+      "asset": "assets/environments/corner_store/objects/penny.png"
+    },
+    {
+      "valueCents": 5,
+      "name": "Nickel",
+      "asset": "assets/environments/corner_store/objects/nickel.png"
+    },
+    {
+      "valueCents": 10,
+      "name": "Dime",
+      "asset": "assets/environments/corner_store/objects/dime.png"
+    },
+    {
+      "valueCents": 25,
+      "name": "Quarter",
+      "asset": "assets/environments/corner_store/objects/quarter.png"
+    }
+  ],
+  "activityData": {
+    "existingActivityId": "corner_store",
+    "products": [
+      {
+        "name": "Oat biscuit",
+        "priceCents": 87
+      },
+      {
+        "name": "Apple",
+        "priceCents": 46
+      }
+    ],
+    "currency": "USD",
+    "notes": "Existing activities.py and math_logic.py remain authoritative. The optional coin tray prepares an answer; Check answer is a separate action."
+  },
+  "propAtlas": {
+    "asset": "assets/environments/corner_store/objects/prop-atlas.png",
+    "frameSize": [
+      64,
+      64
+    ],
+    "columns": 4,
+    "rows": 4,
+    "frameIndices": {
+      "biscuit": 0,
+      "apple": 1,
+      "chips": 2,
+      "soda": 3,
+      "candy": 4,
+      "register": 5,
+      "coin-tray": 6,
+      "basket": 7,
+      "penny": 8,
+      "nickel": 9,
+      "dime": 10,
+      "quarter": 11,
+      "dollar": 12,
+      "receipt": 13,
+      "price-tag": 14,
+      "stock-box": 15
+    }
+  },
+  "notes": "Coordinates estimated from the standalone interior; test gameplay renderer, depth ordering and exact boundaries before releasing. Existing corner-store activity and optional coin aid are not replaced. Additional station activities and movement are proposed."
+}

@@ -1,0 +1,84 @@
+{
+  "locationId": "music_studio",
+  "displayName": "Jade's Music Studio",
+  "implementationStatus": "New activities proposed for repository integration; not installed in the game.",
+  "recommendedFirstActivity": "music_note_duration",
+  "activities": [
+    {
+      "id": "music_note_duration",
+      "stationId": "piano",
+      "title": "Fill a four-beat measure",
+      "skills": ["fractions", "equivalent sums", "addition"],
+      "timeSignature": [4, 4],
+      "quarterNoteBeats": "1",
+      "eighthNoteBeats": "1/2",
+      "targetBeats": "4",
+      "exampleQuarterNotes": 2,
+      "exampleEighthNotes": 4,
+      "question": "Build one complete measure in 4/4 using quarter and eighth notes.",
+      "validation": "Accept any nonnegative combination of up to eight tokens totaling exactly four beats; compare using exact rational arithmetic.",
+      "hint": "One quarter note fills one beat. Two eighth notes fill the same beat. Fill four beat spaces."
+    },
+    {
+      "id": "music_drum_pattern",
+      "stationId": "drums",
+      "title": "Repeat the rhythm",
+      "skills": ["repeated addition", "multiplication"],
+      "pattern": ["kick", "clap", "kick", "clap"],
+      "beatsPerPattern": 4,
+      "repetitions": 3,
+      "answerBeats": 12,
+      "question": "If this four-beat rhythm repeats three times, how many beats will you play?",
+      "hint": "Count four beats for each repeat. Add 4 + 4 + 4, or multiply."
+    },
+    {
+      "id": "music_sequencer_fraction",
+      "stationId": "sequencer",
+      "title": "Make a beat fraction",
+      "skills": ["fractions", "simplifying fractions", "counting"],
+      "rows": 4,
+      "columns": 4,
+      "activePads": 6,
+      "answerFraction": "3/8",
+      "question": "Turn on six of the sixteen pads. What fraction of all pads is on?",
+      "validation": "Validate six active pads and the exact fraction 6/16 or any equivalent fraction; return separate feedback for pattern and numeric selection.",
+      "hint": "Six out of sixteen is 6/16. Divide the numerator and denominator by 2."
+    },
+    {
+      "id": "music_mix_ratio",
+      "stationId": "mixer",
+      "title": "Balance the mix",
+      "skills": ["ratios", "percentages", "part-to-whole"],
+      "melodyParts": 3,
+      "drumParts": 1,
+      "answerMelodyPercent": 75,
+      "answerDrumPercent": 25,
+      "question": "The mix uses three equal parts melody for every one part drums. What percent of the four parts is melody?",
+      "hint": "Three out of four equal parts is 3/4. Convert to a percentage.",
+      "note": "Parts are classroom mix weights, not a decibel scale or a claim about perceived loudness."
+    },
+    {
+      "id": "music_recording_tempo",
+      "stationId": "recording",
+      "title": "Time the recording",
+      "skills": ["rates", "unit conversion", "elapsed time"],
+      "tempoBpm": 120,
+      "beatCount": 8,
+      "answerSeconds": "4",
+      "question": "At 120 beats per minute, how many seconds do eight complete beat intervals take?",
+      "hint": "120 beats in 60 seconds means two beats per second. Divide eight beats by two."
+    },
+    {
+      "id": "music_listening_frequency",
+      "stationId": "listening",
+      "title": "Double the frequency",
+      "skills": ["doubling", "ratios"],
+      "frequencyHz": 220,
+      "octaveMultiplier": 2,
+      "answerHz": 440,
+      "question": "A tone has a frequency of 220 Hz. A tone one octave higher has twice the frequency. What is that frequency?",
+      "hint": "Double 220. The answer describes cycles per second; it is not a volume measurement.",
+      "note": "Optional generated 220 Hz and 440 Hz tones can demonstrate the relationship; present the numbers visually and never require hearing."
+    }
+  ]
+}

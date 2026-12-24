@@ -1,0 +1,409 @@
+{
+  "id": "music_studio",
+  "displayName": "Jade's Music Studio",
+  "scene": "assets/environments/music_studio/interior-base.png",
+  "dropInScene": "assets/scenes/music_studio.png",
+  "highResolutionScene": "assets/environments/music_studio/interior-2x.png",
+  "storefront": "assets/environments/music_studio/storefront.png",
+  "activityDesign": "assets/environments/music_studio/maps/activity-design.json",
+  "coordinateSystem": {
+    "width": 480,
+    "height": 320,
+    "origin": "top-left",
+    "unit": "logical pixel",
+    "rectangleFormat": [
+      "x",
+      "y",
+      "width",
+      "height"
+    ]
+  },
+  "player": {
+    "spawn": [
+      230,
+      280
+    ],
+    "feetCollisionRadius": 4,
+    "suggestedFrameSize": [
+      32,
+      32
+    ],
+    "frameFeetOrigin": [
+      16,
+      30
+    ]
+  },
+  "exit": {
+    "id": "door_to_neighborhood",
+    "rect": [
+      200,
+      301,
+      61,
+      14
+    ],
+    "approach": [
+      230,
+      307
+    ],
+    "target": "neighborhood"
+  },
+  "groundRegions": [
+    [
+      19,
+      112,
+      443,
+      169
+    ],
+    [
+      200,
+      267,
+      61,
+      48
+    ]
+  ],
+  "colliders": [
+    {
+      "id": "upper_left_wall",
+      "rect": [
+        19,
+        112,
+        42,
+        27
+      ]
+    },
+    {
+      "id": "piano",
+      "rect": [
+        78,
+        111,
+        91,
+        11
+      ]
+    },
+    {
+      "id": "piano_stool",
+      "rect": [
+        105,
+        110,
+        38,
+        17
+      ]
+    },
+    {
+      "id": "drum_kit",
+      "rect": [
+        188,
+        112,
+        65,
+        3
+      ]
+    },
+    {
+      "id": "metronome_table",
+      "rect": [
+        257,
+        112,
+        26,
+        3
+      ]
+    },
+    {
+      "id": "sequencer_cabinet",
+      "rect": [
+        296,
+        112,
+        61,
+        7
+      ]
+    },
+    {
+      "id": "mixing_console",
+      "rect": [
+        370,
+        112,
+        92,
+        65
+      ]
+    },
+    {
+      "id": "record_cabinet",
+      "rect": [
+        19,
+        139,
+        65,
+        99
+      ]
+    },
+    {
+      "id": "lower_left_plant",
+      "rect": [
+        19,
+        227,
+        45,
+        54
+      ]
+    },
+    {
+      "id": "recording_stage",
+      "rect": [
+        347,
+        217,
+        115,
+        64
+      ]
+    },
+    {
+      "id": "entry_left_planter_and_post",
+      "rect": [
+        135,
+        262,
+        65,
+        52
+      ]
+    },
+    {
+      "id": "entry_right_planter_and_post",
+      "rect": [
+        261,
+        262,
+        61,
+        52
+      ]
+    }
+  ],
+  "objectSprites": [
+    {
+      "id": "headphones",
+      "asset": "assets/environments/music_studio/objects/scene/headphones.png",
+      "rect": [
+        59,
+        143,
+        23,
+        23
+      ]
+    },
+    {
+      "id": "metronome",
+      "asset": "assets/environments/music_studio/objects/scene/metronome.png",
+      "rect": [
+        256,
+        56,
+        29,
+        29
+      ]
+    },
+    {
+      "id": "beat_sequencer",
+      "asset": "assets/environments/music_studio/objects/scene/beat-sequencer.png",
+      "rect": [
+        305,
+        45,
+        42,
+        42
+      ]
+    },
+    {
+      "id": "mixing_board",
+      "asset": "assets/environments/music_studio/objects/scene/mixing-board.png",
+      "rect": [
+        386,
+        82,
+        61,
+        61
+      ]
+    },
+    {
+      "id": "speaker",
+      "asset": "assets/environments/music_studio/objects/scene/speaker.png",
+      "rect": [
+        401,
+        55,
+        26,
+        26
+      ]
+    },
+    {
+      "id": "microphone",
+      "asset": "assets/environments/music_studio/objects/scene/microphone.png",
+      "rect": [
+        361,
+        213,
+        40,
+        40
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "piano",
+      "number": 1,
+      "name": "Fill a four-beat measure",
+      "activityId": "music_note_duration",
+      "hotspot": [
+        78,
+        56,
+        91,
+        71
+      ],
+      "approach": [
+        123,
+        140
+      ],
+      "interactionRadius": 17,
+      "skills": [
+        "fractions",
+        "equivalent sums"
+      ]
+    },
+    {
+      "id": "drums",
+      "number": 2,
+      "name": "Repeat the rhythm",
+      "activityId": "music_drum_pattern",
+      "hotspot": [
+        188,
+        55,
+        95,
+        60
+      ],
+      "approach": [
+        221,
+        140
+      ],
+      "interactionRadius": 17,
+      "skills": [
+        "counting",
+        "multiplication",
+        "patterns"
+      ]
+    },
+    {
+      "id": "sequencer",
+      "number": 3,
+      "name": "Make a beat fraction",
+      "activityId": "music_sequencer_fraction",
+      "hotspot": [
+        296,
+        45,
+        61,
+        74
+      ],
+      "approach": [
+        327,
+        134
+      ],
+      "interactionRadius": 16,
+      "skills": [
+        "fractions",
+        "simplification"
+      ]
+    },
+    {
+      "id": "mixer",
+      "number": 4,
+      "name": "Balance the mix",
+      "activityId": "music_mix_ratio",
+      "hotspot": [
+        370,
+        62,
+        92,
+        115
+      ],
+      "approach": [
+        353,
+        155
+      ],
+      "interactionRadius": 15,
+      "skills": [
+        "ratios",
+        "percentages"
+      ]
+    },
+    {
+      "id": "recording",
+      "number": 5,
+      "name": "Time the recording",
+      "activityId": "music_recording_tempo",
+      "hotspot": [
+        347,
+        190,
+        115,
+        91
+      ],
+      "approach": [
+        332,
+        242
+      ],
+      "interactionRadius": 14,
+      "skills": [
+        "rates",
+        "elapsed time"
+      ]
+    },
+    {
+      "id": "listening",
+      "number": 6,
+      "name": "Double the frequency",
+      "activityId": "music_listening_frequency",
+      "hotspot": [
+        19,
+        135,
+        65,
+        103
+      ],
+      "approach": [
+        99,
+        190
+      ],
+      "interactionRadius": 16,
+      "skills": [
+        "doubling",
+        "frequency"
+      ]
+    }
+  ],
+  "optionalCharacterPosition": {
+    "characterId": "jade",
+    "feet": [
+      271,
+      179
+    ],
+    "facing": "down",
+    "note": "Optional idle host position at the room center; not a blocking collider."
+  },
+  "propAtlas": {
+    "asset": "assets/environments/music_studio/objects/prop-atlas.png",
+    "frameSize": [
+      64,
+      64
+    ],
+    "columns": 4,
+    "rows": 4,
+    "frameIndices": {
+      "headphones": 0,
+      "vinyl-record": 1,
+      "quarter-note": 2,
+      "eighth-note": 3,
+      "beamed-eighth-notes": 4,
+      "metronome": 5,
+      "mini-keyboard": 6,
+      "drum-pad": 7,
+      "beat-sequencer": 8,
+      "mixing-board": 9,
+      "microphone": 10,
+      "speaker": 11,
+      "waveform-card": 12,
+      "music-notebook": 13,
+      "audio-cable": 14,
+      "equipment-case": 15
+    }
+  },
+  "audio": {
+    "metronome": "assets/environments/music_studio/audio/metronome.wav",
+    "kick": "assets/environments/music_studio/audio/kick.wav",
+    "clap": "assets/environments/music_studio/audio/clap.wav",
+    "tone220": "assets/environments/music_studio/audio/tone-220hz.wav",
+    "tone440": "assets/environments/music_studio/audio/tone-440hz.wav"
+  },
+  "notes": "Proposed pixel-grid collision rectangles, not production runtime physics. All activities are new; actual game registration and UI required. Audio optional and must never be required to solve."
+}
