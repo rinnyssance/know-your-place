@@ -2,7 +2,10 @@
 from pathlib import Path
 from collections import deque
 import json, math, random
-from challenge_generator import LOCATIONS, new_problem, check_answer
+if __package__:
+    from .challenge_generator import LOCATIONS, new_problem, check_answer
+else:
+    from challenge_generator import LOCATIONS, new_problem, check_answer
 
 ASSETS=Path(__file__).resolve().parent/"assets"
 
@@ -33,9 +36,9 @@ def near(a,b,r):
     return (a[0]-b[0])**2+(a[1]-b[1])**2<=r*r
 
 class World:
-    def __init__(self,grade=3,seed=None):
+    def __init__(self,grade=3,seed=None,destinations=LOCATIONS):
         self.maps={loc:json.loads((ASSETS/"maps"/f"{loc}.json").read_text())
-                   for loc in ("neighborhood",*LOCATIONS)}
+                   for loc in ("neighborhood",*destinations)}
         self.location="neighborhood"
         self.position=tuple(self.data["player"]["spawn"])
         self.facing="down"
@@ -64,7 +67,7 @@ class World:
         if self.location!="neighborhood": return None
         return next((p for p in self.data["portals"] if near(self.position,p["approach"],p["radius"])),None)
     def enter(self,target,accessible=False):
-        if self.location!="neighborhood" or target not in LOCATIONS: return False
+        if self.location!="neighborhood" or target not in LOCATIONS or target not in self.maps: return False
         portal=next(p for p in self.data["portals"] if p["target"]==target)
         if not accessible and not near(self.position,portal["approach"],portal["radius"]): return False
         self.location=target;self.position=tuple(self.data["player"]["spawn"]);self.facing="up"
