@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "description": "Exact owner-approved source pack archives; split where GitHub transport is limited.",
+  "archives": [
+    {
+      "name": "Corner-Store-Environment-Pack.zip",
+      "size_bytes": 12307000,
+      "sha256": "10953808bf71e47c8edcbb0a593a0c15ec567fb99b898f733543860b020ea624",
+      "git_blob_sha": "4f0b953e3548e70c0a110501e2c19efacea1dc75",
+      "entries": 50,
+      "parts": [
+        {
+          "name": "Corner-Store-Environment-Pack.zip",
+          "size_bytes": 12307000,
+          "sha256": "10953808bf71e47c8edcbb0a593a0c15ec567fb99b898f733543860b020ea624",
+          "git_blob_sha": "4f0b953e3548e70c0a110501e2c19efacea1dc75",
+          "path": "files/Corner-Store-Environment-Pack.zip"
+        }
+      ]
+    },
+    {
+      "name": "Darnell-Fishing-Pier-Environment-Pack.zip",
+      "size_bytes": 12026431,
+      "sha256": "33384490d529785043e59fe77240a6b4a0365ba6f04dd89ae34f8a53be7b9d14",
+      "git_blob_sha": "41c56854232e5cae57ce379e0e9d4ed5a30a8aae",
+      "entries": 60,
+      "parts": [
+        {
+          "name": "Darnell-Fishing-Pier-Environment-Pack.zip",
+          "size_bytes": 12026431,
+          "sha256": "33384490d529785043e59fe77240a6b4a0365ba6f04dd89ae34f8a53be7b9d14",
+          "git_blob_sha": "41c56854232e5cae57ce379e0e9d4ed5a30a8aae",
+          "path": "files/Darnell-Fishing-Pier-Environment-Pack.zip"
+        }
+      ]
+    },
+    {
+      "name": "Grocery-Run-Environment-Pack.zip",
+      "size_bytes": 11621214,
+      "sha256": "019f0526b3cc4de513cc00afac8608f71e6adfe3e3a195e4abfb070618af5b56",
+      "git_blob_sha": "0e463f39d1b31945bfbf849f9560b98ff73154f3",
+      "entries": 47,
+      "parts": [
+        {
+          "name": "Grocery-Run-Environment-Pack.zip",
+          "size_bytes": 11621214,
+          "sha256": "019f0526b3cc4de513cc00afac8608f71e6adfe3e3a195e4abfb070618af5b56",
+          "git_blob_sha": "0e463f39d1b31945bfbf849f9560b98ff73154f3",
+          "path": "files/Grocery-Run-Environment-Pack.zip"
+        }
+      ]
+    },
+    {
+      "name": "Jade-Music-Studio-Environment-Pack.zip",
+      "size_bytes": 12623924,
+      "sha256": "b5cebe0498c044972f9f5b22b8159d3792699a51dcd60a78138a1388b0dca769",
+      "git_blob_sha": "4c77031ce515545a95679f828b24fb9413257896",
+      "entries": 59,
+      "parts": [
+        {
+          "name": "Jade-Music-Studio-Environment-Pack.zip.part00",
+          "size_bytes": 8000000,
+          "sha256": "fa21a2c80e6db42a97139cd0c122219fa951ab58e90f55a2d552894096dab6b8",
+          "git_blob_sha": "29a46854618c26712d9ab021e1a81ea77a7a4bf9",
+          "path": "files/Jade-Music-Studio-Environment-Pack.zip.part00"
+        },
+        {
+          "name": "Jade-Music-Studio-Environment-Pack.zip.part01",
+          "size_bytes": 4623924,
+          "sha256": "c047bad5f6a5e5dd9c7e5cd6964930cbf549c23d8229d5b4c119be1b17af3c0f",
+          "git_blob_sha": "4fe8f63be6441bb9acacc59c34dd0b80e4cd30ef",
+          "path": "files/Jade-Music-Studio-Environment-Pack.zip.part01"
+        }
+      ]
+    },
+    {
+      "name": "Know-Your-Place-Complete-Character-Kit.zip",
+      "size_bytes": 22464049,
+      "sha256": "95b37484d8082247118260aacd632dd14c8d279033d97f75658a002421584146",
+      "git_blob_sha": "a1b14b5869c5662367efdef56d9cb0b5e210be9b",
+      "entries": 190,
+      "parts": [
+        {
+          "name": "Know-Your-Place-Complete-Character-Kit.zip.part00",
+          "size_bytes": 8000000,
+          "sha256": "721fa12856d4dd20e811f44594f2899271ce949990e6ee041372c68260bb16f6",
+          "git_blob_sha": "69cb97ec13156dcd3634ec976a1b3b48187ab3de",
+          "path": "files/Know-Your-Place-Complete-Character-Kit.zip.part00"
+        },
+        {
+          "name": "Know-Your-Place-Complete-Character-Kit.zip.part01",
+          "size_bytes": 8000000,
+          "sha256": "9c86c920fba02fc3db3b80f5b961bdbd364758b39abd38009647ebd003ebf9a6",
+          "git_blob_sha": "589dbcee2e90bbcc6ca3ea58c9592388190d875f",
+          "path": "files/Know-Your-Place-Complete-Character-Kit.zip.part01"
+        },
+        {
+          "name": "Know-Your-Place-Complete-Character-Kit.zip.part02",
+          "size_bytes": 6464049,
+          "sha256": "d5746a494e3984b881d37677273813db216c5139e8e5c9cd60ea711c12b0de25",
+          "git_blob_sha": "3a29ef8169310b2424fa6927632ee8e96d901f68",
+          "path": "files/Know-Your-Place-Complete-Character-Kit.zip.part02"
+        }
+      ]
+    },
+    {
+      "name": "Tami-Kitchen-Environment-Pack.zip",
+      "size_bytes": 12191579,
+      "sha256": "be56a2d7f49c84f89a3ced0fed486bb9a6dfb1dd6189f2f44cbb1a0eddb24376",
+      "git_blob_sha": "8d4e85b7a46d66187025ebe79c1e46aafe5950b6",
+      "entries": 57,
+      "parts": [
+        {
+          "name": "Tami-Kitchen-Environment-Pack.zip",
+          "size_bytes": 12191579,
+          "sha256": "be56a2d7f49c84f89a3ced0fed486bb9a6dfb1dd6189f2f44cbb1a0eddb24376",
+          "git_blob_sha": "8d4e85b7a46d66187025ebe79c1e46aafe5950b6",
+          "path": "files/Tami-Kitchen-Environment-Pack.zip"
+        }
+      ]
+    },
+    {
+      "name": "Know-Your-Place-Audio-Asset-Pack.zip",
+      "size_bytes": 24850381,
+      "sha256": "efe53849021a65338eedb5a1760ad612c0d8ba6535e654367e7b55af910ccfa9",
+      "git_blob_sha": "93e57913c4465afe95d5a0a2bd4adb651d5edf9a",
+      "entries": 55,
+      "parts": [
+        {
+          "name": "Know-Your-Place-Audio-Asset-Pack.zip.part00",
+          "size_bytes": 8000000,
+          "sha256": "a7a84a56c15a7838e03ee93e7464d702bd2cef201d793047f6764aa4b5504300",
+          "git_blob_sha": "78b68a22aeacfd8aa800ea6597c530bf585e99f3",
+          "path": "files/Know-Your-Place-Audio-Asset-Pack.zip.part00"
+        },
+        {
+          "name": "Know-Your-Place-Audio-Asset-Pack.zip.part01",
+          "size_bytes": 8000000,
+          "sha256": "75e25da73fea86dea310eb298c81d3c129764fbb4e8f367d64f0301b6834a735",
+          "git_blob_sha": "9e15007b5299fb8e37e3ab606e6229172a4424e7",
+          "path": "files/Know-Your-Place-Audio-Asset-Pack.zip.part01"
+        },
+        {
+          "name": "Know-Your-Place-Audio-Asset-Pack.zip.part02",
+          "size_bytes": 8000000,
+          "sha256": "e9ae7443fb31eb12d00c1513f041139c026c37a0b9465f6b4e4c22f43ad29164",
+          "git_blob_sha": "22f21646d85b97133339daac8e3722e1cf6dd100",
+          "path": "files/Know-Your-Place-Audio-Asset-Pack.zip.part02"
+        },
+        {
+          "name": "Know-Your-Place-Audio-Asset-Pack.zip.part03",
+          "size_bytes": 850381,
+          "sha256": "51681b48d58c8f38d8e385b9da1ec409e05a00de6560ccb89f1d5b6b76d4fd93",
+          "git_blob_sha": "02e44ebbfae1e46b811063e8c2fc9cc565794d2e",
+          "path": "files/Know-Your-Place-Audio-Asset-Pack.zip.part03"
+        }
+      ]
+    },
+    {
+      "name": "Know-Your-Place-Connected-World-Prototype.zip",
+      "size_bytes": 11876437,
+      "sha256": "bba9346e358a6b486c77993ad2cf35f04d25a371ba2c1bde5af3030813d50830",
+      "git_blob_sha": "cb7c03033987a8cc0c5ae043f99dd17bfa6edfd4",
+      "entries": 141,
+      "parts": [
+        {
+          "name": "Know-Your-Place-Connected-World-Prototype.zip",
+          "size_bytes": 11876437,
+          "sha256": "bba9346e358a6b486c77993ad2cf35f04d25a371ba2c1bde5af3030813d50830",
+          "git_blob_sha": "cb7c03033987a8cc0c5ae043f99dd17bfa6edfd4",
+          "path": "files/Know-Your-Place-Connected-World-Prototype.zip"
+        }
+      ]
+    },
+    {
+      "name": "Lena-Garden-Sewing-Environment-Pack.zip",
+      "size_bytes": 13978175,
+      "sha256": "199ec1e4dfad37b6af03ada76b1371408f6b864daa7620961a6eba976cd1c0a2",
+      "git_blob_sha": "3487fbe57573a336089f01fd03a1e93b7ee980ed",
+      "entries": 62,
+      "parts": [
+        {
+          "name": "Lena-Garden-Sewing-Environment-Pack.zip.part00",
+          "size_bytes": 8000000,
+          "sha256": "a92a78a6650a42971bc5df8e48b6f6e52792db18b162ffcc4cf58187d8214c60",
+          "git_blob_sha": "5e67038c3be799225dd0544bbfd8431635667b29",
+          "path": "files/Lena-Garden-Sewing-Environment-Pack.zip.part00"
+        },
+        {
+          "name": "Lena-Garden-Sewing-Environment-Pack.zip.part01",
+          "size_bytes": 5978175,
+          "sha256": "88d485531e070e4f2749cd092589d3df7cad93c155ee585ef514fc95b4aca8d2",
+          "git_blob_sha": "c942a7c9bdd32dcc71cf817342d50d53e2ee0e66",
+          "path": "files/Lena-Garden-Sewing-Environment-Pack.zip.part01"
+        }
+      ]
+    }
+  ]
+}
