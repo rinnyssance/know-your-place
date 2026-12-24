@@ -20,7 +20,17 @@ Every activity includes optional hints, a visual aid, input guidance, supportive
 
 The first playable Corner Store activity, shown in the current Python/Tkinter build with temporary artwork and the optional tens-and-ones aid open.
 
-The first playable build was merged into `main` in [PR #1](https://github.com/rinnyssance/know-your-place/pull/1) on December 16, 2026. The new world/audio branch stages approved assets and a separate connected-world reference prototype; the root game remains the first playable build.
+The first playable build was merged into `main` in [PR #1](https://github.com/rinnyssance/know-your-place/pull/1) on December 16, 2026. The development branch adds the first walkable route from [Issue #3](https://github.com/rinnyssance/know-your-place/issues/3).
+
+### Walk to Tami’s kitchen
+
+Choose **Walk to Tami’s kitchen** in the neighborhood bar. Guide Malik north from the houses, around the plaza and east to the gold marker by the kitchen. Use **arrows or WASD** to move and **E** at a marker or near Tami. Walk around the island to the measuring counter to help with the lemon juice. Closing the lesson returns you to the same spot. Escape leaves the kitchen at its outdoor entrance, then ends the walk.
+
+You can also use Tab and Enter or click the visit, conversation, measurement and exit buttons. The three original lesson buttons remain available even when map art cannot load. The walk uses a fixed 960 × 640 canvas plus controls. Smaller displays may clip it.
+
+**Implementation and credits.** Codex assisted with the Python/Tk integration and tests. `neighborhood.py` selects the kitchen portal, Tami and the measure station from the connected-world pack. It shares collision and transition logic with `prototypes/connected_world/world_model.py`. Keep that directory with the game. `walk_view.py` uses the credited neighborhood and kitchen PNGs, Malik’s directional frames and Tami’s idle frame unchanged on disk, scaling by whole factors in Tk. No new assets, fonts, packages or curriculum sources were added. The original kitchen session owns answers, hints and completion for both routes.
+
+Only the kitchen opens from the walk. Other interiors, additional character interactions, grade-specific practice, audio and local saves remain future work. Progress lasts until the game closes. Human playtesting and owner review remain pending.
 
 ## Run the Game
 
@@ -29,7 +39,7 @@ Requires **Python 3.12+ with Tkinter** and a graphical desktop. No extra pip pac
 To get this branch and launch the game:
 
 ```shell
-git clone https://github.com/rinnyssance/know-your-place.git
+git clone --branch codex/world-assets-and-roadmap https://github.com/rinnyssance/know-your-place.git
 cd know-your-place
 python game.py
 ```
@@ -177,7 +187,7 @@ Read [AGENTS.md](AGENTS.md), the [Game Design Document](docs/GAME_DESIGN.md), an
 
 ## Approved neighborhood and audio development handoff (December 23, 2026)
 
-**Status:** source archives and runtime assets prepared; root game functionality unchanged. This is the Codex starting point, not a claim that the new world is already fully implemented.
+**Status** — The root game uses the approved map and kitchen for the optional walk described above. The standalone prototype still demonstrates the wider world.
 
 ![Approved original connected neighborhood map, with plaza, six shops and waterfront](prototypes/connected_world/assets/scenes/neighborhood.png)
 
